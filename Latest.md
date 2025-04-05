@@ -1,17 +1,17 @@
 # Latest Autobuilds
 
-[linux64-nonfree-7.1](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-04-09-06/ffmpeg-n7.1.1-6-g48c0f071d4-linux64-nonfree-7.1.tar.xz)
+[linux64-nonfree-7.1](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-05-09-02/ffmpeg-n7.1.1-6-g48c0f071d4-linux64-nonfree-7.1.tar.xz)
 
-[linux64-nonfree-shared-7.1](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-04-09-06/ffmpeg-n7.1.1-6-g48c0f071d4-linux64-nonfree-shared-7.1.tar.xz)
+[linux64-nonfree-shared-7.1](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-05-09-02/ffmpeg-n7.1.1-6-g48c0f071d4-linux64-nonfree-shared-7.1.tar.xz)
 
-[linux64-nonfree-shared](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-04-09-06/ffmpeg-N-119137-g46762c8b82-linux64-nonfree-shared.tar.xz)
+[linux64-nonfree-shared](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-05-09-02/ffmpeg-N-119148-gccf073e772-linux64-nonfree-shared.tar.xz)
 
-[linux64-nonfree](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-04-09-06/ffmpeg-N-119137-g46762c8b82-linux64-nonfree.tar.xz)
+[linux64-nonfree](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-05-09-02/ffmpeg-N-119148-gccf073e772-linux64-nonfree.tar.xz)
 
-[win64-nonfree-7.1](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-04-09-06/ffmpeg-n7.1.1-6-g48c0f071d4-win64-nonfree-7.1.zip)
+[win64-nonfree-7.1](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-05-09-02/ffmpeg-n7.1.1-6-g48c0f071d4-win64-nonfree-7.1.zip)
 
-[win64-nonfree-shared-7.1](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-04-09-06/ffmpeg-n7.1.1-6-g48c0f071d4-win64-nonfree-shared-7.1.zip)
+[win64-nonfree-shared-7.1](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-05-09-02/ffmpeg-n7.1.1-6-g48c0f071d4-win64-nonfree-shared-7.1.zip)
 
-[win64-nonfree-shared](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-04-09-06/ffmpeg-N-119137-g46762c8b82-win64-nonfree-shared.zip)
+[win64-nonfree-shared](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-05-09-02/ffmpeg-N-119148-gccf073e772-win64-nonfree-shared.zip)
 
-[win64-nonfree](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-04-09-06/ffmpeg-N-119137-g46762c8b82-win64-nonfree.zip)
+[win64-nonfree](https://github.com/bai0012/FFmpeg-Builds/releases/download/autobuild-2025-04-05-09-02/ffmpeg-N-119148-gccf073e772-win64-nonfree.zip)
